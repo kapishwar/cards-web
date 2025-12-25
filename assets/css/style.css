@@ -1,0 +1,33 @@
+
+.card{
+    width: 196px;
+}
+
+
+
+
+.card img{
+  width: 160px;
+  background:#FAFAFA;
+  height: 200px;
+  object-fit: contain;
+  transition: 0.3s;
+}
+
+
+.card button{
+    border-radius: 5px;
+    width:150px;
+    margin-left: 21px;
+}
+
+.card h5{
+    color: green;
+}
+
+.card p{
+    /* word-wrap: break-word; */
+    /* overflow-wrap: break-word; */
+    color: dimgrey;
+   
+}
